@@ -1,0 +1,45 @@
+<!--  CART Page -->
+<!--  Kiesha Williams 1807031 Monday 11am class-->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cart</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body onload="displayCart()">
+
+<!--  NAVBAR -->
+<nav>
+    <h1>Kawaii 💜 Your #1 BTS Shop</h1>
+    <ul>
+        <li><a href="index.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<!--  BANNER -->
+<div class="banner">BORAHAE 💜</div>
+
+<h2>Your Cart</h2>
+
+<!--  CART DISPLAY -->
+<div id="cartItems"></div>
+
+<!--  TOTAL DISPLAY -->
+<h3>Total: <span id="total">J$0</span></h3>
+
+<!--  BUTTONS -->
+<button onclick="clearCart()">Clear Cart</button>
+<button onclick="window.location.href='checkout.html'">Checkout</button>
+
+<!--  BOTTOM BANNER WITH BTS MEMBERS -->
+<div class="bottom-banner">
+    Kim Namjoon! Kim Seokjin! Min Yoongi! Jung Hoseok! Park Jimin! Kim Taehyung! Jeon Jungkook! BTS!
+</div>
+
+
+<script src="../script.js"></script>
+</body>
+</html>

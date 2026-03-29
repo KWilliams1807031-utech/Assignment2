@@ -1,0 +1,118 @@
+/*  COLOR VARIABLES (BTS PURPLE + WHITE THEME) */
+:root {
+    --purple: rgb(88, 28, 135); /* BORAHAE PURPLE */
+    --white: #ffffff;
+}
+
+/*  BODY STYLING */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: var(--white);
+    color: var(--purple);
+}
+/*  NAVBAR USING FLEXBOX */
+nav {
+    display: flex;
+    justify-content: space-between; /* logo on left, links on right */
+    align-items: center;
+    background: var(--purple);
+    padding: 15px 30px; /* more horizontal padding */
+    position: relative; /* allows absolute centering of h1 if needed */
+}
+
+/*  NAVBAR BUSINESS NAME */
+nav h1 {
+    color: var(--white);
+    font-size: 32px;       /* bigger business name */
+    font-weight: bold;
+    text-align: center;     /* centers text inside h1 */
+    flex: 1;                /* takes available space, helps center visually */
+}
+
+nav h2 {
+    color: var(--white);
+    font-size: 28px;       /* bigger business name */
+    font-weight: bold;
+    text-align: center;     /* centers text inside h2 */
+    flex: 1;                /* takes available space, helps center visually */
+}
+
+
+/*  NAV LINKS */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.banner {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--purple);
+    margin: 20px auto;
+}
+
+/*  PRODUCTS GRID */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* equal-size cards */
+    gap: 20px;
+    padding: 20px;
+}
+
+/*  PRODUCT CARD */
+.product {
+    border: 1px solid var(--purple);
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 350px; /* equal height for all cards */
+}
+
+/*  PRODUCT IMAGE */
+.product img {
+    max-width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/*  BUTTON STYLING */
+button {
+    background: var(--purple);
+    color: var(--white);
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: auto; /* push button to bottom */
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/*  BOTTOM BANNER */
+.bottom-banner {
+    background-color: var(--purple);
+    color: var(--white);
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
